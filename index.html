@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Gilli Danda 3D</title><link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}</script>
+</head><body><main id="game">
+<header><div class="brand">🏏 <span><b>GILLI DANDA</b><small>3D VILLAGE CHALLENGE</small></span></div><div class="stats"><span>SCORE <b id="score">0</b></span><span>OUTS <b id="outs">0</b></span><span>LEVEL <b id="level">EASY</b></span></div><button id="pause">Ⅱ</button></header>
+<div id="message">Choose a challenge, then press START GAME</div>
+<div class="controls"><div><button id="left">◀</button><button id="right">▶</button></div><button id="hit">HIT GILLI ⤴</button></div>
+<footer><span id="task">TASK 1: Score 3 runs</span><div class="bar"><i id="progress"></i></div><span id="taskCount">0 / 3</span></footer>
+<section id="start" class="modal"><article><small>WELCOME TO THE VILLAGE GROUND</small><h1>Gilli Danda <em>3D</em></h1><p>Hit the gilli beyond the three boundaries. The fielders will chase it and try to catch it!</p>
+<label>CHALLENGE LEVEL<select id="difficulty"><option value="0">Easy · slower fielders</option><option value="1">Medium · faster fielders</option><option value="2">Hard · quick fielders</option></select></label>
+<label>BATTER NAME<input id="playerName" maxlength="14" value="Player 1"></label>
+<div class="rules"><b>10 PLAYERS</b><span>1 batter + 3 fielders in each of 3 zones</span><b>SCORING</b><span>Boundary 1 = 1 run · Boundary 2 = 2 runs · Boundary 3 = 3 runs</span><b>OUT</b><span>If any fielder catches the gilli before it lands, you are out.</span></div>
+<button id="startBtn" class="primary">START GAME →</button><small class="help">Laptop: A/D or ←/→ to move · SPACE to hit · P to pause</small></article></section>
+<section id="result" class="modal hidden"><article><small>SHOT RESULT</small><h2 id="resultTitle">NICE SHOT!</h2><p id="resultText"></p><button id="next" class="primary">NEXT BALL →</button></article></section>
+<section id="pausePanel" class="modal hidden"><article><small>GAME PAUSED</small><h2>Take a breather</h2><button id="resume" class="primary">RESUME</button><button id="restart" class="secondary">RESTART MATCH</button></article></section>
+</main><script type="module" src="game.js"></script></body></html>
